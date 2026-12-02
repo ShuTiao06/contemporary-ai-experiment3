@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "dropout": 0.3,
+  "augment": false,
+  "mean": [
+    0.4918399328533495,
+    0.48254119119348987,
+    0.44681958341843686
+  ],
+  "std": [
+    0.247050730723189,
+    0.2435421222430249,
+    0.26169221308322754
+  ],
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-05,
+  "pretrained": false,
+  "parameters": 814570,
+  "python_version": "3.10.19",
+  "numpy_version": "2.2.6",
+  "torch_version": "2.5.1+cu121",
+  "torchvision_version": "0.20.1+cu121",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "mixed_precision": true,
+  "deterministic": true
+}

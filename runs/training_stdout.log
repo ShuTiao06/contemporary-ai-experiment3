@@ -1,0 +1,65 @@
+Files already downloaded and verified
+Files already downloaded and verified
+device=cuda; train=45000 val=5000 test=10000; mean=[0.4918399328533495, 0.48254119119348987, 0.44681958341843686]; std=[0.247050730723189, 0.2435421222430249, 0.26169221308322754]
+baseline 01/30 loss=1.3885 train=0.4918 val=0.6308 best=0.6308 time=6.5s
+baseline 02/30 loss=0.8975 train=0.6843 val=0.6922 best=0.6922 time=6.1s
+baseline 03/30 loss=0.7173 train=0.7492 val=0.7226 best=0.7226 time=6.1s
+baseline 04/30 loss=0.6035 train=0.7896 val=0.7742 best=0.7742 time=6.1s
+baseline 05/30 loss=0.5192 train=0.8193 val=0.7766 best=0.7766 time=6.2s
+baseline 06/30 loss=0.4529 train=0.8426 val=0.7942 best=0.7942 time=6.1s
+baseline 07/30 loss=0.3861 train=0.8636 val=0.7714 best=0.7942 time=6.2s
+baseline 08/30 loss=0.3312 train=0.8851 val=0.8124 best=0.8124 time=6.2s
+baseline 09/30 loss=0.2794 train=0.9026 val=0.7938 best=0.8124 time=6.2s
+baseline 10/30 loss=0.2276 train=0.9204 val=0.8084 best=0.8124 time=6.3s
+baseline 11/30 loss=0.1803 train=0.9366 val=0.8054 best=0.8124 time=6.2s
+baseline 12/30 loss=0.1408 train=0.9504 val=0.8052 best=0.8124 time=6.1s
+baseline 13/30 loss=0.1149 train=0.9597 val=0.8384 best=0.8384 time=6.1s
+baseline 14/30 loss=0.0831 train=0.9712 val=0.8236 best=0.8384 time=6.1s
+baseline 15/30 loss=0.0674 train=0.9768 val=0.8280 best=0.8384 time=6.1s
+baseline 16/30 loss=0.0473 train=0.9848 val=0.8332 best=0.8384 time=6.1s
+baseline 17/30 loss=0.0335 train=0.9896 val=0.8364 best=0.8384 time=6.2s
+baseline 18/30 loss=0.0246 train=0.9929 val=0.8452 best=0.8452 time=6.2s
+baseline 19/30 loss=0.0158 train=0.9961 val=0.8482 best=0.8482 time=6.1s
+baseline 20/30 loss=0.0125 train=0.9972 val=0.8398 best=0.8482 time=6.2s
+baseline 21/30 loss=0.0107 train=0.9976 val=0.8444 best=0.8482 time=6.2s
+baseline 22/30 loss=0.0080 train=0.9984 val=0.8488 best=0.8488 time=6.1s
+baseline 23/30 loss=0.0061 train=0.9992 val=0.8470 best=0.8488 time=6.1s
+baseline 24/30 loss=0.0052 train=0.9991 val=0.8456 best=0.8488 time=6.2s
+baseline 25/30 loss=0.0042 train=0.9994 val=0.8488 best=0.8488 time=6.2s
+baseline 26/30 loss=0.0043 train=0.9993 val=0.8496 best=0.8496 time=6.2s
+baseline 27/30 loss=0.0034 train=0.9996 val=0.8506 best=0.8506 time=6.2s
+baseline 28/30 loss=0.0037 train=0.9995 val=0.8516 best=0.8516 time=6.3s
+baseline 29/30 loss=0.0033 train=0.9996 val=0.8514 best=0.8516 time=6.3s
+baseline 30/30 loss=0.0030 train=0.9997 val=0.8508 best=0.8516 time=6.2s
+FINISHED baseline: {"best_epoch": 28, "best_val_acc": 0.8516, "test_loss": 0.8434818359375, "test_accuracy": 0.8448, "test_correct": 8448, "test_total": 10000, "per_class_accuracy": [0.866, 0.921, 0.746, 0.721, 0.829, 0.791, 0.882, 0.87, 0.921, 0.901], "training_seconds": 185.24730830000044, "parameters": 814570}
+augmented 01/30 loss=1.5527 train=0.4260 val=0.5818 best=0.5818 time=6.2s
+augmented 02/30 loss=1.1144 train=0.6003 val=0.6514 best=0.6514 time=6.3s
+augmented 03/30 loss=0.9339 train=0.6691 val=0.6858 best=0.6858 time=6.3s
+augmented 04/30 loss=0.8117 train=0.7129 val=0.7050 best=0.7050 time=6.3s
+augmented 05/30 loss=0.7413 train=0.7434 val=0.7688 best=0.7688 time=6.5s
+augmented 06/30 loss=0.6858 train=0.7620 val=0.7618 best=0.7688 time=6.4s
+augmented 07/30 loss=0.6310 train=0.7827 val=0.7294 best=0.7688 time=6.3s
+augmented 08/30 loss=0.5918 train=0.7961 val=0.7776 best=0.7776 time=6.5s
+augmented 09/30 loss=0.5609 train=0.8044 val=0.7724 best=0.7776 time=6.4s
+augmented 10/30 loss=0.5294 train=0.8171 val=0.8104 best=0.8104 time=6.4s
+augmented 11/30 loss=0.5017 train=0.8282 val=0.8396 best=0.8396 time=6.5s
+augmented 12/30 loss=0.4741 train=0.8367 val=0.8292 best=0.8396 time=6.5s
+augmented 13/30 loss=0.4560 train=0.8440 val=0.8364 best=0.8396 time=6.5s
+augmented 14/30 loss=0.4355 train=0.8503 val=0.8432 best=0.8432 time=6.5s
+augmented 15/30 loss=0.4136 train=0.8592 val=0.8478 best=0.8478 time=6.5s
+augmented 16/30 loss=0.3934 train=0.8639 val=0.8468 best=0.8478 time=6.5s
+augmented 17/30 loss=0.3775 train=0.8699 val=0.8586 best=0.8586 time=6.6s
+augmented 18/30 loss=0.3581 train=0.8757 val=0.8452 best=0.8586 time=6.5s
+augmented 19/30 loss=0.3417 train=0.8814 val=0.8628 best=0.8628 time=6.5s
+augmented 20/30 loss=0.3295 train=0.8868 val=0.8602 best=0.8628 time=6.4s
+augmented 21/30 loss=0.3163 train=0.8898 val=0.8680 best=0.8680 time=6.4s
+augmented 22/30 loss=0.3035 train=0.8960 val=0.8726 best=0.8726 time=6.5s
+augmented 23/30 loss=0.2886 train=0.9011 val=0.8760 best=0.8760 time=6.5s
+augmented 24/30 loss=0.2832 train=0.9034 val=0.8780 best=0.8780 time=6.5s
+augmented 25/30 loss=0.2734 train=0.9048 val=0.8782 best=0.8782 time=6.5s
+augmented 26/30 loss=0.2662 train=0.9081 val=0.8784 best=0.8784 time=6.5s
+augmented 27/30 loss=0.2588 train=0.9103 val=0.8794 best=0.8794 time=6.4s
+augmented 28/30 loss=0.2527 train=0.9135 val=0.8824 best=0.8824 time=6.4s
+augmented 29/30 loss=0.2485 train=0.9135 val=0.8806 best=0.8824 time=6.4s
+augmented 30/30 loss=0.2485 train=0.9143 val=0.8822 best=0.8824 time=6.4s
+FINISHED augmented: {"best_epoch": 28, "best_val_acc": 0.8824, "test_loss": 0.37595087890625, "test_accuracy": 0.8796, "test_correct": 8796, "test_total": 10000, "per_class_accuracy": [0.898, 0.958, 0.821, 0.733, 0.882, 0.839, 0.923, 0.88, 0.945, 0.917], "training_seconds": 193.02858349999588, "parameters": 814570}

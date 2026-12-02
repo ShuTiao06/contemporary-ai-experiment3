@@ -1,0 +1,49 @@
+{
+  "selected_by_validation": "augmented",
+  "runs": {
+    "baseline": {
+      "best_epoch": 28,
+      "best_val_acc": 0.8516,
+      "test_loss": 0.8434818359375,
+      "test_accuracy": 0.8448,
+      "test_correct": 8448,
+      "test_total": 10000,
+      "per_class_accuracy": [
+        0.866,
+        0.921,
+        0.746,
+        0.721,
+        0.829,
+        0.791,
+        0.882,
+        0.87,
+        0.921,
+        0.901
+      ],
+      "training_seconds": 185.24730830000044,
+      "parameters": 814570
+    },
+    "augmented": {
+      "best_epoch": 28,
+      "best_val_acc": 0.8824,
+      "test_loss": 0.37595087890625,
+      "test_accuracy": 0.8796,
+      "test_correct": 8796,
+      "test_total": 10000,
+      "per_class_accuracy": [
+        0.898,
+        0.958,
+        0.821,
+        0.733,
+        0.882,
+        0.839,
+        0.923,
+        0.88,
+        0.945,
+        0.917
+      ],
+      "training_seconds": 193.02858349999588,
+      "parameters": 814570
+    }
+  }
+}

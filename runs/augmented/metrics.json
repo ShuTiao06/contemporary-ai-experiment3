@@ -1,0 +1,22 @@
+{
+  "best_epoch": 28,
+  "best_val_acc": 0.8824,
+  "test_loss": 0.37595087890625,
+  "test_accuracy": 0.8796,
+  "test_correct": 8796,
+  "test_total": 10000,
+  "per_class_accuracy": [
+    0.898,
+    0.958,
+    0.821,
+    0.733,
+    0.882,
+    0.839,
+    0.923,
+    0.88,
+    0.945,
+    0.917
+  ],
+  "training_seconds": 193.02858349999588,
+  "parameters": 814570
+}
